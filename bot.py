@@ -18,7 +18,7 @@ def keep_alive():
 t = Thread(target=run)
 t.start()
 
-Bot ayarları
+#Bot ayarları
 TOKEN = "9002787774:AAGvGvaBlItbxndAy5g0MI2k_OTmAB2BvTM"
 bot = telebot.TeleBot(TOKEN)
 
