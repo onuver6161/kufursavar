@@ -4,7 +4,7 @@ import os
 from threading import Thread
 from flask import Flask
 
-Render'ın botu uyanık tutması için minik web sunucusu
+#Render'ın botu uyanık tutması için minik web sunucusu
 app = Flask('')
 
 @app.route('/')
